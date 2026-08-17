@@ -117,5 +117,19 @@
     "years": "2026-06",
     "coords": [49.1427, 9.2109],
     "type": "study"
+  },
+  {
+    "title": "Mont Blanc",
+    "desc": "In August 2026, I visited Mont Blanc (Monte Bianco) in the Alps, experiencing its majestic peaks and crisp cool air.",
+    "years": "2026-08",
+    "coords": [45.8326, 6.8652],
+    "type": "travel"
+  },
+  {
+    "title": "Cogne",
+    "desc": "In August 2026, I spent time exploring the alpine valley of Cogne in Gran Paradiso National Park, enjoying the refreshing mountain coolness and tranquil summer scenery.",
+    "years": "2026-08",
+    "coords": [45.6083, 7.3560],
+    "type": "travel"
   }
 ]
