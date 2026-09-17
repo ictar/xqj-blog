@@ -131,5 +131,12 @@
     "years": "2026-08",
     "coords": [45.6083, 7.3560],
     "type": "travel"
+  },
+  {
+    "title": "Sardinia",
+    "desc": "In mid-September 2026, I traveled to Sardinia, Italy, staying in Olbia. I took two day boat tours exploring nearby islands and beaches (including Palau and Cala Luna), and experienced floating freely in the sea for the first time — super joyful!",
+    "years": "2026-09",
+    "coords": [40.9238, 9.4975],
+    "type": "travel"
   }
 ]
