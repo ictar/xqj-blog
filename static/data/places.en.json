@@ -138,5 +138,12 @@
     "years": "2026-09",
     "coords": [40.9238, 9.4975],
     "type": "travel"
+  },
+  {
+    "title": "St. Moritz",
+    "desc": "On November 29, 2026, I set out from Milan to Tirano and rode the iconic red train to St. Moritz, Switzerland, experiencing the magical transition from autumn straight into winter. Watching the red train wind through the snow-covered landscape was breathtaking!",
+    "years": "2026-11",
+    "coords": [46.4908, 9.8355],
+    "type": "travel"
   }
 ]
